@@ -2,7 +2,7 @@
 
 A compact **PyTorch** neural network, wrapped in a **Streamlit** UI, that automatically routes incoming support tickets to the correct team — Technical, Billing, Account, Shipping, or General.
 
-**🔗 Live demo:** [Add your Streamlit Cloud link here](#)
+**🔗 Live demo:** [https://service-desk-tickets-classifier-qxzv79atbh35jzbwkudrpo.streamlit.app/]
 
 ## Overview
 
