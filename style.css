@@ -1,0 +1,116 @@
+/* ---------- Ticket Classifier custom theme ---------- */
+
+.stApp {
+    background: linear-gradient(180deg, #f7f8fc 0%, #eef1f8 100%);
+}
+
+/* Main title block */
+.app-header {
+    padding: 1.25rem 1.5rem;
+    border-radius: 16px;
+    background: linear-gradient(135deg, #4f46e5 0%, #7c3aed 100%);
+    color: #ffffff;
+    margin-bottom: 1.25rem;
+    box-shadow: 0 8px 24px rgba(79, 70, 229, 0.25);
+}
+.app-header h1 {
+    margin: 0;
+    font-size: 1.6rem;
+    font-weight: 700;
+    color: #ffffff !important;
+}
+.app-header p {
+    margin: 0.25rem 0 0;
+    color: rgba(255, 255, 255, 0.85);
+    font-size: 0.95rem;
+}
+
+/* Metric cards */
+.metric-card {
+    background: #ffffff;
+    border-radius: 14px;
+    padding: 1rem 1.25rem;
+    border: 1px solid #e6e8f0;
+    box-shadow: 0 2px 8px rgba(20, 20, 43, 0.05);
+    text-align: center;
+}
+.metric-card .label {
+    font-size: 0.8rem;
+    color: #6b7280;
+    text-transform: uppercase;
+    letter-spacing: 0.04em;
+    margin-bottom: 0.35rem;
+}
+.metric-card .value {
+    font-size: 1.9rem;
+    font-weight: 700;
+    color: #1f2937;
+}
+.metric-card.accent .value { color: #4f46e5; }
+.metric-card.success .value { color: #059669; }
+
+/* Section cards */
+.section-card {
+    background: #ffffff;
+    border-radius: 14px;
+    padding: 1.25rem 1.5rem;
+    border: 1px solid #e6e8f0;
+    box-shadow: 0 2px 8px rgba(20, 20, 43, 0.04);
+    margin-bottom: 1.25rem;
+}
+.section-card h3 {
+    margin-top: 0;
+    font-size: 1.05rem;
+    color: #1f2937;
+}
+
+/* Category badge */
+.badge {
+    display: inline-block;
+    padding: 0.3rem 0.9rem;
+    border-radius: 999px;
+    font-weight: 600;
+    font-size: 0.85rem;
+    background: #eef2ff;
+    color: #4338ca;
+    border: 1px solid #c7d2fe;
+}
+
+/* Sidebar */
+section[data-testid="stSidebar"] {
+    background: #14142b;
+}
+section[data-testid="stSidebar"] * {
+    color: #e5e7eb !important;
+}
+section[data-testid="stSidebar"] h2, 
+section[data-testid="stSidebar"] .stSlider label {
+    color: #ffffff !important;
+}
+
+/* Buttons */
+.stButton > button {
+    background: linear-gradient(135deg, #4f46e5 0%, #7c3aed 100%);
+    color: #ffffff;
+    border: none;
+    border-radius: 10px;
+    padding: 0.55rem 1.4rem;
+    font-weight: 600;
+    box-shadow: 0 4px 14px rgba(79, 70, 229, 0.3);
+    transition: transform 0.15s ease;
+}
+.stButton > button:hover {
+    transform: translateY(-1px);
+    box-shadow: 0 6px 18px rgba(79, 70, 229, 0.4);
+}
+
+/* Progress bar */
+.stProgress > div > div > div {
+    background: linear-gradient(90deg, #4f46e5, #7c3aed);
+}
+
+/* Dataframe / expander */
+.streamlit-expanderHeader {
+    font-weight: 600;
+    color: #1f2937;
+}
